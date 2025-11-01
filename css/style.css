@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.body {
+    background-color: #F3FCF7;
+    height: 100vh;
+}
+
+/* ****Header**** */
+.header-area {
+    background-color: #F3FCF7;
+   padding: 20px;
+   
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 180px;
+   
+}
+
+.header-left {
+    position: relative;
+}
+
+.logo {
+    width: 400px;
+    margin-left: 1rem;
+}
+
+/* ****Nav bar**** */
+.header-right {
+    flex-grow: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+/* Mobile menu */
+.mobile-menu {
+    display: none;
+    cursor: pointer;
+    margin-right: 1rem;
+}
+
+.nav-container {
+    display: flex;
+}
+
+.nav-ul {
+    display: flex;
+    list-style-type: none;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    margin-right: 3rem;
+}
+
+.nav-li {
+    text-decoration: none;
+    cursor: pointer;
+    color: #1D1D1F;
+    font-size: 16px;
+    /* Hover after effect */
+    position: relative;
+    padding-bottom: 5px;
+    /* space for the dot */
+}
+
+/* ****Nav bar hover**** */
+.nav-li:hover {
+    color: #06C167;
+}
+
+/* pseudo-element ::after to create the dot. */
+.nav-li:hover::after {
+    content: '';
+    position: absolute;
+    /*places it right below the text*/
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    /*centers the dot under the text.*/
+    width: 6px;
+    height: 6px;
+    background-color: #06C167;
+    border-radius: 50%;
+}
+
+/* ****Responsive using Media Query**** */
+@media(max-width:873px) {
+
+    /* nav-container block */
+    .nav-container {
+        display: block;
+    }
+
+    .nav-ul {
+        display: none;
+        flex-direction: column;
+
+    }
+
+    .mobile-menu {
+        display: block;
+        background-color: #F3FCF7;
+        margin-top: 10px;
+
+        right: 20px;
+    }
+}
+
+/* ****Hero**** */
+/* Hero top */
+.hero-area {
+    display: flex;
+    margin-top: 0;
+}
+
+.hero-container-top {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 80px;
+    background-color: #F3FCF7;
+    gap: 300px;
+    width: 1900px;
+    height: 400px;
+    /* margin-top: 200px; */
+}
+
+/* Hero top left */
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: relative;
+}
+
+.hero-title {
+    color: #1D1D1F;
+    font-size: 75px;
+    max-width: 500px;
+    line-height: 1.2;
+}
+
+.hero-info {
+    color: #1D1D1F;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 500px;
+    /*Why ?*/
+}
+
+.hero-get-started {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 100px;
+    min-width: 300px;
+    background-color: #06C167;
+    color: #F3FCF7;
+    cursor: pointer;
+}
+
+.fa-solid {
+    width: 22.38px;
+    height: 11px;
+}
+
+/* Hero logos bottom */
+.hero-logos-bottom {
+    display: flex;
+    background-color: white;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;    
+    bottom: -110px; /* controls overlap depth */
+
+}
+.other-logos {
+  display: flex;
+  gap: 110px;
+}
+
+.other-logos img {
+  height: 40px;
+  object-fit: contain;
+}
+
+
+/* Hero top right*/
+.hero-right {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-img-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+}
+
+.hero-img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* Ratings and Quality tags */
+.hero-img-tags {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 15px;
+}
+
+.hero-img-ratings {
+    background-color: #F3FCF7;
+    padding: 10px 15px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    top: 50%;
+    left: -22%;
+}
+
+.hero-img-quality {
+    background-color: #F3FCF7;
+    padding: 10px 15px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    top: 35%;
+    right: -15%
+}
+
+.quality-img {
+    width: 30px;
+    height: 30px;
+}
+
+/* Polcadot image */
+.hero-img-dots {
+    position: absolute;
+    bottom: -30px;
+    right: -30px;
+}
+
+
+/*
+.other-logos {
+  display: flex;
+  gap: 60px;
+}
+
+.other-logos img {
+  height: 40px;
+  object-fit: contain;
+} */
